@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "41B3B512-E221-448E-B5E6-02263CA26B1D"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4961398F-1FBC-4A94-AB33-66F700E367C7"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "otus_1/components/first/FirstScreen.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "19"
+            endingLineNumber = "19"
+            landmarkName = "body"
+            landmarkType = "24">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "otus_1/AppState.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "12"
+            endingLineNumber = "12"
+            landmarkName = "AppState"
+            landmarkType = "3">
+            <Locations>
+               <Location
+                  uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3 - f781ccb3d8d8c87a"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "property wrapper backing initializer of otus_1.AppState.selectedFlow : otus_1.RootTabViewItem"
+                  moduleName = "otus_1.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/Vyahirev.Mihail/projects/otus_ios/dz/1/otus_1/otus_1/AppState.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3 - e27d421be25cef80"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "otus_1.AppState.selectedFlow.getter : otus_1.RootTabViewItem"
+                  moduleName = "otus_1.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/Vyahirev.Mihail/projects/otus_ios/dz/1/otus_1/otus_1/AppState.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3 - 93687e9309a787b4"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "otus_1.AppState.selectedFlow.setter : otus_1.RootTabViewItem"
+                  moduleName = "otus_1.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/Vyahirev.Mihail/projects/otus_ios/dz/1/otus_1/otus_1/AppState.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3 - f7f9d62e30333583"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "otus_1.AppState.selectedFlow.modify : otus_1.RootTabViewItem"
+                  moduleName = "otus_1.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/Vyahirev.Mihail/projects/otus_ios/dz/1/otus_1/otus_1/AppState.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3 - 4594a8df2058f3ad"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "otus_1.AppState.$selectedFlow.getter : Combine.Published&lt;otus_1.RootTabViewItem&gt;.Publisher"
+                  moduleName = "otus_1.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/Vyahirev.Mihail/projects/otus_ios/dz/1/otus_1/otus_1/AppState.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3 - 195321d1345cbc5e"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "otus_1.AppState.$selectedFlow.setter : Combine.Published&lt;otus_1.RootTabViewItem&gt;.Publisher"
+                  moduleName = "otus_1.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/Vyahirev.Mihail/projects/otus_ios/dz/1/otus_1/%3Cstdin%3E"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "76740EB0-5071-46C9-B46B-DEB58344BFB3 - 315f7c2e23eb92a0"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "otus_1.AppState.$selectedFlow.modify : Combine.Published&lt;otus_1.RootTabViewItem&gt;.Publisher"
+                  moduleName = "otus_1.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/Vyahirev.Mihail/projects/otus_ios/dz/1/otus_1/otus_1/AppState.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
